@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test.describe('Playwright Docs - ABT Smoke Check - Verify Installation', () => {
   test('Verify navigation to Installation guide', async ({ page }) => {
     await test.step('Open Playwright homepage', async () => {
-      await page.goto('https://playwright.dev/');
+      await page.goto('/');
       await expect(page).toHaveTitle(/Playwright/);
     });
 
@@ -22,7 +22,7 @@ test.describe('Playwright Docs - ABT Smoke Check - Verify Installation', () => {
 test.describe('Playwright Docs - ABT Smoke Check - Verify Writing Tests', () => {
   test('Verify navigation to Writing Tests guide', async ({ page }) => {
     await test.step('Open Playwright homepage', async () => {
-      await page.goto('https://playwright.dev/');
+      await page.goto('/');
       await expect(page).toHaveTitle(/Playwright/);
     });
 
